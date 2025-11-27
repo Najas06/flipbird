@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Flappy Bird Anniversary</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Menu Screen -->
+        <div id="menuScreen" class="screen">
+            <div class="screen-content">
+                <h1 class="game-title">Flappy Bird</h1>
+                <h2 class="anniversary-title">Anniversary Edition</h2>
+                <button id="startButton" class="game-button">Start</button>
+            </div>
+        </div>
+
+        <!-- Level Complete Screen -->
+        <div id="levelCompleteScreen" class="screen hidden">
+            <div class="screen-content">
+                <h2 id="levelCompleteTitle" class="screen-title">Level Complete!</h2>
+                <p id="levelCompleteYear" class="year-display"></p>
+                <button id="nextLevelButton" class="game-button">Next Year</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="screen hidden">
+            <div class="screen-content">
+                <h2 class="screen-title">Game Over</h2>
+                <p id="finalScore" class="score-display"></p>
+                <button id="restartButton" class="game-button">Try Again</button>
+            </div>
+        </div>
+
+        <!-- Anniversary Message Screen -->
+        <div id="anniversaryScreen" class="screen hidden">
+            <div class="screen-content">
+                <h2 class="anniversary-message">Congratulations</h2>
+                <h3 class="anniversary-message-large">I love you so much</h3>
+                <h3 class="anniversary-message-large">Happy Anniversary</h3>
+                <button id="replayButton" class="game-button">Play Again</button>
+            </div>
+        </div>
+
+        <!-- Game UI Overlay -->
+        <div id="gameUI" class="game-ui hidden">
+            <div class="ui-top">
+                <div class="level-display">
+                    <span id="currentYear" class="year-badge">2021</span>
+                </div>
+                <div class="score-display">
+                    <span id="currentScore">0</span> / 5
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/sounds.js"></script>
+    <script src="js/level.js"></script>
+    <script src="js/bird.js"></script>
+    <script src="js/pipe.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
+
+

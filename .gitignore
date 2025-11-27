@@ -1,0 +1,27 @@
+# Sound files (user-provided)
+sounds/*.mp3
+sounds/*.wav
+sounds/*.ogg
+
+# Image files (user-provided)
+images/photos/*.jpg
+images/photos/*.jpeg
+images/photos/*.png
+images/photos/*.gif
+
+# Keep directory structure
+!sounds/.gitkeep
+!images/photos/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
